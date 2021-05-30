@@ -6,7 +6,7 @@ Puede ejecutar el comando JavaDoc en paquetes completos, archivos fuente individ
 #### 1. Nombre de la clase, descripción general, número de versión, nombre de autores.
 #### 2. Documentación de cada constructor o método (especialmente los públicos) incluyendo: nombre del constructor o método, tipo de retorno, nombres y tipos de parámetros si los hay, descripción general, descripción de parámetros (si los hay), descripción del valor que devuelve.
 
-## ¿Qué son los doclest?
+## ¿Qué son los doclets?
 #### Los doclets son clases en Java que utilizan la API doclet para especificar el contenido y el formato de la salida de la herramienta javadoc, de forma predeterminada la herramienta javadoc utiliza el doclet estándar proporcionado por Sun Microsystems para generar documentación de la API en formato HTML.
 ![](http://3.bp.blogspot.com/-bYgpHuN9ylc/T-DDgMyrCNI/AAAAAAAADmA/RyfakCnXZe4/s1600/ojo-al-dato.gif)
 
