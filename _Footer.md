@@ -1,0 +1,4 @@
+## ¿Qúe es el JavaDoc?
+#### El comando JavaDoc analiza las declaraciones y los comentarios de la documentación en un conjunto de archivos fuente de Java y produce un conjunto correspondiente de páginas HTML que describen (por defecto) las clases públicas y protegidas, clases anidadas (pero no clases internas anónimas), interfaces, constructores, métodos y campos. Puede utilizar el comando JavaDoc para generar la documentación de la API o la documentación de implementación para un conjunto de archivos fuente.
+
+Puede ejecutar el comando JavaDoc en paquetes completos, archivos fuente individuales o ambos. Al documentar paquetes completos, puede usar la opción -subpackages para recorrer de forma recursiva un directorio y sus subdirectorios, o para pasar una lista explícita de nombres de paquetes. Cuando documente archivos fuente individuales, pase una lista de nombres de archivos fuente Java.
