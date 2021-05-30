@@ -14,4 +14,3 @@ Puede ejecutar el comando JavaDoc en paquetes completos, archivos fuente individ
 #### - Las variables de instancia o de clase no se suelen documentar  a nivel de javadoc.
 
 #### Tags para JavaDoc
-![](https://imgur.com/fE5qVsC)
