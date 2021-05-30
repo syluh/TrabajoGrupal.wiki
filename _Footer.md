@@ -12,3 +12,6 @@ Puede ejecutar el comando JavaDoc en paquetes completos, archivos fuente individ
 
 #### - El doclet estándar no valida el contenido de los comentarios de la documentación para verificar su conformidad ni intenta corregir ningún error en los comentarios de la documentación. Tenga mayor énfasis en que pueden surgir al generar una salida no conforme o una salida que contenga contenido ejecutable, como JavaScript, al ejecutar el comando javadoc. El doclet estándar proporciona la opción -Xdoclint para ayudarlo a detectar problemas comunes en los comentarios de la documentación; sin embargo, también se recomienda verificar la salida generada con las herramientas de verificación y conformidad apropiadas.
 #### - Las variables de instancia o de clase no se suelen documentar  a nivel de javadoc.
+
+#### Tags para JavaDoc
+![](https://imgur.com/fE5qVsC)
