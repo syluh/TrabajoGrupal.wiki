@@ -6,5 +6,7 @@ Puede ejecutar el comando JavaDoc en paquetes completos, archivos fuente individ
 #### 1. Nombre de la clase, descripción general, número de versión, nombre de autores.
 #### 2. Documentación de cada constructor o método (especialmente los públicos) incluyendo: nombre del constructor o método, tipo de retorno, nombres y tipos de parámetros si los hay, descripción general, descripción de parámetros (si los hay), descripción del valor que devuelve.
 
-## Dato a tener en cuenta
+
+![](http://3.bp.blogspot.com/-bYgpHuN9ylc/T-DDgMyrCNI/AAAAAAAADmA/RyfakCnXZe4/s1600/ojo-al-dato.gif)
+
 #### El doclet estándar no valida el contenido de los comentarios de la documentación para verificar su conformidad ni intenta corregir ningún error en los comentarios de la documentación. Tenga mayor énfasis en que pueden surgir al generar una salida no conforme o una salida que contenga contenido ejecutable, como JavaScript, al ejecutar el comando javadoc. El doclet estándar proporciona la opción -Xdoclint para ayudarlo a detectar problemas comunes en los comentarios de la documentación; sin embargo, también se recomienda verificar la salida generada con las herramientas de verificación y conformidad apropiadas.
